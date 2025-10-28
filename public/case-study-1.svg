@@ -1,0 +1,25 @@
+<svg width="450" height="300" viewBox="0 0 450 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="450" height="300" rx="12" fill="white"/>
+<g filter="url(#filter0_f_101_2)">
+<circle cx="150" cy="150" r="80" fill="#EBF5FF"/>
+</g>
+<path d="M100 200C150 150 250 150 300 200" stroke="#D1E4FF" stroke-width="20" stroke-linecap="round"/>
+<path d="M120 180C160 140 240 140 280 180" stroke="#A3C9FF" stroke-width="15" stroke-linecap="round"/>
+<rect x="50" y="50" width="350" height="200" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<foreignObject x="70" y="70" width="310" height="160">
+  <div xmlns="http://www.w3.org/1999/xhtml" style="font-family: sans-serif; font-size: 14px; color: #475569;">
+    <h4 style="color: #1E293B; margin:0 0 10px 0;">Patient Chart</h4>
+    <p style="margin:0 0 5px 0;"><strong>BP:</strong> 145/90 mmHg</p>
+    <p style="margin:0 0 5px 0;"><strong>HR:</strong> 88 bpm</p>
+    <p style="margin:0 0 15px 0;"><strong>Chief Complaint:</strong> Intermittent abdominal pain...</p>
+    <p style="margin:0; font-weight: 500; color: #0B4FA3;">AI Analysis: Suggesting further investigation for possible IBD or functional disorder...</p>
+  </div>
+</foreignObject>
+<defs>
+<filter id="filter0_f_101_2" x="-30" y="-30" width="360" height="360" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="50" result="effect1_foregroundBlur_101_2"/>
+</filter>
+</defs>
+</svg>

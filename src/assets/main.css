@@ -1,0 +1,58 @@
+@import './base.css';
+
+#app {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  font-weight: normal;
+  background-color: #f8fafc;
+}
+
+a,
+.green {
+  text-decoration: none;
+  color: hsla(160, 100%, 37%, 1);
+  transition: 0.4s;
+  padding: 3px;
+}
+
+@media (hover: hover) {
+  a:hover {
+    background-color: hsla(160, 100%, 37%, 0.2);
+  }
+}
+
+/* Remove starter template's desktop two-column layout to avoid empty half and misalignment */
+.md :where(p, ul, ol) {
+  margin: 0.75rem 0;
+  line-height: 1.7;
+}
+.md h1, .md h2, .md h3, .md h4, .md h5 {
+  margin: 1.25rem 0 0.75rem 0;
+  font-weight: 600;
+}
+.md h1 { font-size: 1.5em; }
+.md h2 { font-size: 1.25em; }
+.md h3 { font-size: 1.1em; }
+.md pre {
+  background-color: #1e293b;
+  color: #e2e8f0;
+  padding: 1rem;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.md code {
+  font-family: 'Fira Code', monospace;
+}
+.md a {
+  color: var(--brand-600);
+  text-decoration: none;
+  font-weight: 500;
+}
+.md a:hover {
+  text-decoration: underline;
+}
+.md ul, .md ol {
+  padding-left: 1.5rem;
+}
